@@ -1,0 +1,3 @@
+comparator,preferred,observed_RMSE_difference,CI95_low,CI95_high,interpretation
+OLS_degree_1,Lasso_degree_1,0.4406208099597606,-0.4331356706380866,1.2932407222524507,Interval includes zero; direction remains uncertain
+Lasso_degree_2,Lasso_degree_1,-2.7204919074780634,-4.762035929764787,-0.6276481958996863,Interval favors comparator; exploratory conditional comparison

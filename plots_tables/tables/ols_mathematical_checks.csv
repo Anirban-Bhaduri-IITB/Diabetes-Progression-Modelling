@@ -1,0 +1,9 @@
+,value
+RSS,1012598.045100959
+TSS,2144968.498583569
+MSS,1132370.453482612
+TSS_minus_MSS_minus_RSS,-1.862645149230957e-09
+training_R2,0.5279193863361497
+residual_variance_estimate,2960.8129973712253
+max_abs_X_transpose_residual,1.956834694283316e-11
+max_prediction_difference_vs_sklearn,2.8421709430404007e-13

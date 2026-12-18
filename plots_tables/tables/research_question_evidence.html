@@ -1,0 +1,71 @@
+<style>
+        table.project-evidence {width:100%; min-width:720px; table-layout:fixed;
+          border-collapse:collapse; font-size:13px; line-height:1.4;}
+        table.project-evidence th, table.project-evidence td {
+          white-space:normal !important; overflow-wrap:anywhere;
+          text-align:left !important; vertical-align:top; padding:9px;
+          border-bottom:1px solid #d7dee5;}
+        table.project-evidence thead th {background:#edf3f8; color:#18364e;}
+        table.project-evidence tbody th {font-weight:600;}
+        </style><div style="overflow-x:auto"><table class="dataframe project-evidence">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>analysis</th>
+      <th>computed evidence</th>
+      <th>conclusion</th>
+      <th>interpretation limit</th>
+    </tr>
+    <tr>
+      <th>question</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>1. Which baseline characteristics have the strongest statistical association with disease progression?</th>
+      <td>Training correlations; conditional OLS HC3/BH</td>
+      <td>bmi: r=+0.605, s5: r=+0.552, bp: r=+0.445</td>
+      <td>The strongest marginal associations are bmi, s5, bp. HC3 BH p&lt;0.05: sex, bmi, bp, s5.</td>
+      <td>Marginal and conditional evidence differ; neither is causal.</td>
+    </tr>
+    <tr>
+      <th>2. How well can a linear model explain the variation in the target?</th>
+      <td>Original-feature OLS: train, CV and test R²</td>
+      <td>R²: train 0.528; CV 0.480; test 0.453.</td>
+      <td>Original-feature OLS explains 45.3% of test variation relative to the test-mean reference.</td>
+      <td>This measures this model's fit, not all information available in the predictors.</td>
+    </tr>
+    <tr>
+      <th>3. Does regularization improve generalization when predictors are correlated?</th>
+      <td>Nested RMSE at matched polynomial degree; coefficient comparisons</td>
+      <td>Original-feature outer RMSE: OLS 55.395; Ridge 55.584; Lasso 55.644. Polynomial improvements versus same-degree OLS: 4/4.</td>
+      <td>Regularization lowers mean outer error in 4 of the four polynomial comparisons; assess original-feature differences separately.</td>
+      <td>Mean differences and coefficient shrinkage do not by themselves establish superiority or causal effects.</td>
+    </tr>
+    <tr>
+      <th>4. Do nonlinear models capture relationships that a linear model cannot?</th>
+      <td>Polynomial outer errors, selected terms and exploratory holdout comparison</td>
+      <td>Lowest outer mean RMSE: original features 55.395; polynomial 56.733. Quadratic-minus-preferred RMSE difference: -2.720; 95% conditional interval [-4.762, -0.628].</td>
+      <td>No polynomial candidate improves on the lowest original-feature mean outer RMSE in this run. The existing holdout provides exploratory evidence favoring quadratic Lasso over the training-selected model.</td>
+      <td>Mixed evidence across assessments does not identify the true functional form or justify test-driven reselection.</td>
+    </tr>
+    <tr>
+      <th>5. How sensitive are the conclusions to the choice of model?</th>
+      <td>Cross-model errors, outer choices and retuned term recurrence</td>
+      <td>Original-feature test RMSE range: 53.413–53.853; cubic OLS: 287.134. Outer choices: {'Lasso_degree_1': 4, 'Ridge_degree_1': 1}.</td>
+      <td>Original-feature test errors are within the practical tolerance; inspect high-degree errors and coefficient stability separately.</td>
+      <td>The tolerance is descriptive; overlapping refits and local polynomial bases limit stability interpretation.</td>
+    </tr>
+    <tr>
+      <th>6. Which model provides the best balance between predictive accuracy and interpretability?</th>
+      <td>Declared training-only simplicity rule; final assessment</td>
+      <td>Lasso_degree_1: 9 nonzero terms; test RMSE 53.413; procedure outer mean RMSE 55.644.</td>
+      <td>I recommend Lasso_degree_1 under the fixed accuracy–interpretability rule.</td>
+      <td>This preference is not statistical equivalence; the quadratic holdout result remains exploratory.</td>
+    </tr>
+  </tbody>
+</table></div>

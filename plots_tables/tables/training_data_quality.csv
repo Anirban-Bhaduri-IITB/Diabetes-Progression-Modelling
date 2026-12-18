@@ -1,0 +1,12 @@
+,dtype,missing,unique_values,minimum,maximum
+age,float64,0,56,19.0,79.0
+sex,float64,0,2,1.0,2.0
+bmi,float64,0,153,18.1,41.3
+bp,float64,0,91,62.0,133.0
+s1,float64,0,132,110.0,301.0
+s2,float64,0,259,41.6,242.4
+s3,float64,0,60,22.0,99.0
+s4,float64,0,54,2.0,9.09
+s5,float64,0,163,3.2581,6.107
+s6,float64,0,56,58.0,124.0
+progression,float64,0,199,25.0,346.0

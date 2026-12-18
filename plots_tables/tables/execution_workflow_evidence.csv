@@ -1,0 +1,10 @@
+step,current_result,decision_and_limit
+1. Acquire and check data,Verified 442 rows and source checksums.,Reuse a valid cache; stop on integrity failure.
+2. Separate assessment data,Training 353; reserved test 89.,Fit preprocessing and perform selection on training rows only.
+3. Explore training data,Largest absolute Pearson association: bmi.,Inspect relationships and collinearity; do not infer causation.
+4. Establish linear fit,Original OLS training R2 0.528.,"Check numerical OLS agreement, uncertainty and influence before adding complexity."
+5. Tune nine candidates,Lowest development CV RMSE: 55.349.,Compare degrees and penalties using common folds; inspect solver failures.
+6. Assess the full selection rule,Outer mean RMSE: 55.644.,Assess the fixed procedure; do not choose a new winner from outer means.
+7. Freeze and interpret,Training-selected model: Lasso_degree_1.,Inspect actual terms and retuned recurrence; 2% tolerance is a practical preference.
+8. Assess existing holdout,Preferred test RMSE: 53.413.,Report generalization on these rows; do not retune after viewing test outcomes.
+9. Quantify comparison uncertainty,2 comparisons. The existing holdout provides exploratory evidence favoring quadratic Lasso over the training-selected model.,"Use conditional exploratory intervals, not proof of superiority or equivalence."

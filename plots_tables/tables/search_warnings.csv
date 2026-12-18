@@ -1,0 +1,2177 @@
+,context,model,degree,category,message
+0,development,Lasso,3,FitFailedWarning,"
+7 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.925e+02, tolerance: 1.741e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.671e+01, tolerance: 1.640e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.955e+02, tolerance: 1.806e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 9.958e+02, tolerance: 1.729e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.802e+02, tolerance: 1.655e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.225e+01, tolerance: 1.806e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.941e+01, tolerance: 1.729e+01
+"
+1,development,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan           nan -130.3822599  -112.64128469
+  -95.24066358  -80.88517755  -69.43455233  -62.44452272  -58.98793953
+  -57.97802517  -57.26811695  -58.02591631  -61.07862966  -68.6291738
+  -78.13363382  -78.13363382]"
+2,development,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -31.47134381 -34.17816379
+ -36.91040447 -39.53606922 -42.30995093 -45.22322886 -48.07982335
+ -51.13353598 -54.02312591 -56.77442922 -60.39093934 -68.16096798
+ -77.89811568 -77.89811568]"
+3,development,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [         nan          nan          nan -91.49269318 -81.64894616
+ -71.89622579 -62.50997396 -55.27412145 -49.74086023 -48.20466405
+ -47.51706083 -47.10589221 -48.51482991 -51.96639308 -59.0226268
+ -66.86728501 -66.86728501]"
+4,development,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -23.20074522 -25.53514014
+ -27.82992773 -30.08826594 -32.61904913 -35.62595559 -38.7187848
+ -41.6579901  -44.49364965 -47.4146329  -51.22444583 -58.37218849
+ -66.3733472  -66.3733472 ]"
+5,development,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [        nan         nan         nan -1.94496217 -1.18756298 -0.55046634
+ -0.11365823  0.18325574  0.34086013  0.41210886  0.43159688  0.44576518
+  0.43260126  0.37212036  0.20846893 -0.02731868 -0.02731868]"
+6,development,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [       nan        nan        nan 0.83669829 0.80743571 0.77544459
+ 0.7423998  0.70495611 0.66293468 0.61895367 0.56896632 0.51879271
+ 0.46858714 0.39869385 0.2338316  0.         0.        ]"
+7,outer_1,Lasso,3,FitFailedWarning,"
+10 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.057e+03, tolerance: 1.427e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.126e+03, tolerance: 1.250e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.679e+03, tolerance: 1.495e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.390e+03, tolerance: 1.358e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.405e+02, tolerance: 1.428e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.068e+02, tolerance: 1.250e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.278e+02, tolerance: 1.495e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.236e+03, tolerance: 1.358e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.415e+01, tolerance: 1.428e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.307e+01, tolerance: 1.358e+01
+"
+8,outer_1,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan           nan -171.32582584 -138.21936091
+ -112.69458991  -94.18149121  -72.91712844  -63.5124117   -59.05880259
+  -57.23078256  -56.55859739  -58.50815996  -61.44469077  -68.36496826
+  -78.35916663  -78.35916663]"
+9,outer_1,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -24.51425369 -28.07111835
+ -31.70470373 -35.46337034 -39.44529205 -43.35631757 -46.83821886
+ -50.27615287 -53.64972917 -56.9246154  -60.67591069 -68.22030959
+ -78.50702806 -78.50702806]"
+10,outer_1,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan           nan -109.89391878  -92.10626835
+  -77.21201954  -67.61333929  -57.07837156  -50.10524944  -47.35870056
+  -46.31461803  -46.29724986  -48.63157097  -52.06822482  -58.59049286
+  -67.0217657   -67.0217657 ]"
+11,outer_1,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -17.18024612 -19.96678017
+ -22.96270453 -26.28204568 -29.79419936 -33.37079635 -36.89822308
+ -40.24052471 -43.64823678 -47.14683768 -51.17798586 -58.16719585
+ -66.81022447 -66.81022447]"
+12,outer_1,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [        nan         nan         nan -4.23007859 -2.43494373 -1.2234475
+ -0.55111811  0.09338878  0.31544748  0.41210151  0.44797739  0.46313857
+  0.42859559  0.37129602  0.22274876 -0.02495847 -0.02495847]"
+13,outer_1,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [       nan        nan        nan 0.90226865 0.87185087 0.83666012
+ 0.79568054 0.74723242 0.69449448 0.64347211 0.58938965 0.53265208
+ 0.47394621 0.40242137 0.24442659 0.         0.        ]"
+14,outer_2,Lasso,2,FitFailedWarning,"
+1 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.130e+01, tolerance: 1.335e+01
+"
+15,outer_2,Lasso,2,UserWarning,"One or more of the test scores are non-finite: [         nan -66.60373364 -66.10267203 -65.50302851 -64.70537899
+ -63.49151321 -61.46013515 -59.62915596 -58.64556214 -57.76383226
+ -57.04991411 -56.91630024 -57.71855073 -61.32378701 -69.24608216
+ -76.9373271  -76.9373271 ]"
+16,outer_2,Lasso,2,UserWarning,"One or more of the train scores are non-finite: [         nan -45.53275587 -45.59813445 -45.75635128 -46.08386547
+ -46.53554878 -47.13716239 -47.85880993 -48.80745507 -50.18283853
+ -52.04925053 -54.1930108  -56.04874845 -59.75012616 -67.89823438
+ -76.17523503 -76.17523503]"
+17,outer_2,Lasso,2,UserWarning,"One or more of the test scores are non-finite: [         nan -51.46028434 -50.97875669 -50.35544845 -49.53409932
+ -48.59648426 -47.63308055 -46.93568669 -46.81580498 -46.65435505
+ -46.83075627 -46.96949431 -47.8797295  -51.78259834 -59.20524072
+ -65.55287394 -65.55287394]"
+18,outer_2,Lasso,2,UserWarning,"One or more of the train scores are non-finite: [         nan -36.17320741 -36.18643018 -36.24583728 -36.43053698
+ -36.77849029 -37.25294255 -38.04269802 -39.21430248 -40.708715
+ -42.49222832 -44.6715727  -46.5409954  -50.40106717 -57.90937279
+ -64.86569007 -64.86569007]"
+19,outer_2,Lasso,2,UserWarning,"One or more of the test scores are non-finite: [        nan  0.19788476  0.21103976  0.22676346  0.24785953  0.27731163
+  0.32472901  0.36529385  0.38682634  0.40530311  0.41995797  0.42251533
+  0.40614757  0.33010158  0.14535592 -0.05518995 -0.05518995]"
+20,outer_2,Lasso,2,UserWarning,"One or more of the train scores are non-finite: [       nan 0.64249543 0.64146466 0.63897251 0.63379483 0.62658554
+ 0.61686274 0.60506534 0.58928017 0.56585094 0.5330101  0.49378879
+ 0.45846738 0.38457558 0.20532024 0.         0.        ]"
+21,outer_2,Lasso,3,FitFailedWarning,"
+11 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.159e+02, tolerance: 1.280e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.690e+03, tolerance: 1.312e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.200e+02, tolerance: 1.287e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.608e+03, tolerance: 1.331e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.822e+03, tolerance: 1.335e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.998e+01, tolerance: 1.280e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.965e+01, tolerance: 1.312e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.890e+01, tolerance: 1.287e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.020e+02, tolerance: 1.331e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 7.062e+01, tolerance: 1.335e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.583e+01, tolerance: 1.331e+01
+"
+22,outer_2,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan -170.39621998           nan -113.30754818
+  -95.68228582  -81.27777283  -67.66881296  -60.58352789  -58.34922246
+  -57.70153794  -57.23894424  -57.73292652  -61.24670571  -69.24608216
+  -76.9373271   -76.9373271 ]"
+23,outer_2,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan -20.87874811          nan -27.34402307
+ -30.70543848 -34.205477   -38.03463898 -42.07659524 -45.92926371
+ -49.35065971 -52.51165529 -55.73710348 -59.65072902 -67.89823438
+ -76.17523503 -76.17523503]"
+24,outer_2,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan -117.09152728           nan  -80.27770244
+  -70.0329115   -61.90321836  -53.73328995  -48.11801337  -46.82724346
+  -46.66118287  -46.74225824  -47.76990053  -51.68003942  -59.20524072
+  -65.55287394  -65.55287394]"
+25,outer_2,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan -14.24802129          nan -19.68511023
+ -22.58480445 -25.55074519 -28.79141102 -32.46530846 -36.35756482
+ -39.83538862 -42.93820256 -46.21063556 -50.30614226 -57.90937279
+ -64.86569007 -64.86569007]"
+26,outer_2,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [        nan         nan -4.41003457         nan -1.31660298 -0.64790172
+ -0.18938847  0.17713525  0.34306364  0.39247803  0.40649671  0.41627299
+  0.40596522  0.33177863  0.14535592 -0.05518995 -0.05518995]"
+27,outer_2,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [       nan        nan 0.92451954        nan 0.87085785 0.83724562
+ 0.79805624 0.75038567 0.69451662 0.63619727 0.58001764 0.5246664
+ 0.46452883 0.38664841 0.20532024 0.         0.        ]"
+28,outer_3,Lasso,3,FitFailedWarning,"
+9 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.931e+02, tolerance: 1.419e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.956e+03, tolerance: 1.387e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.299e+03, tolerance: 1.467e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.787e+02, tolerance: 1.497e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.835e+03, tolerance: 1.440e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.745e+01, tolerance: 1.387e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.143e+02, tolerance: 1.467e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.082e+01, tolerance: 1.497e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.166e+02, tolerance: 1.440e+01
+"
+29,outer_3,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan -217.80758188 -182.74228099 -146.10468318
+ -106.42027074  -84.03824274  -70.32327309  -62.91515838  -59.91489965
+  -59.02146093  -58.48059681  -59.67259802  -62.39646821  -69.66423346
+  -80.55087728  -80.55087728]"
+30,outer_3,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan -20.92147245 -24.33902826 -27.74759049
+ -31.74169731 -35.56000752 -39.56477833 -43.39704485 -47.06136809
+ -50.50742281 -53.51674936 -57.01596826 -60.83043827 -68.4186801
+ -79.93418595 -79.93418595]"
+31,outer_3,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan -146.79892793 -126.91205589 -106.67442931
+  -82.85989669  -66.62981142  -55.86799892  -49.86667164  -48.45335676
+  -48.18601853  -48.18915864  -50.2272712   -53.35834503  -59.99979163
+  -69.11466788  -69.11466788]"
+32,outer_3,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan -14.35398974 -17.24123622 -20.16045767
+ -23.5590838  -26.66479233 -29.89848216 -33.27843881 -37.09400172
+ -40.67447233 -43.84988034 -47.76977862 -51.67806446 -58.77360218
+ -68.4071404  -68.4071404 ]"
+33,outer_3,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [        nan         nan -6.74199484 -4.4826327  -2.50572016 -0.87317245
+ -0.1854551   0.18374428  0.35500792  0.41840363  0.43746443  0.4480234
+  0.42516499  0.37205394  0.21789708 -0.04664435 -0.04664435]"
+34,outer_3,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [       nan        nan 0.93111149 0.90680813 0.87891239 0.84166069
+ 0.80159304 0.75453215 0.70482273 0.6530334  0.60050227 0.55163411
+ 0.49107358 0.42069465 0.26706278 0.         0.        ]"
+35,outer_4,Lasso,2,FitFailedWarning,"
+1 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.558e+01, tolerance: 1.382e+01
+"
+36,outer_4,Lasso,2,UserWarning,"One or more of the test scores are non-finite: [         nan -64.68544364 -63.63978002 -62.79364143 -61.78607389
+ -61.06877573 -60.28018619 -59.05071831 -57.96774758 -57.04540703
+ -56.38993155 -56.15596528 -57.17042191 -60.84120105 -68.82211524
+ -78.40685953 -78.40685953]"
+37,outer_4,Lasso,2,UserWarning,"One or more of the train scores are non-finite: [         nan -46.86616005 -46.94081743 -47.10149908 -47.5123039
+ -47.99176351 -48.45447653 -49.02522113 -49.84785366 -50.99755411
+ -52.43495113 -54.03088471 -56.23283811 -59.99452401 -68.15831534
+ -78.1155374  -78.1155374 ]"
+38,outer_4,Lasso,2,UserWarning,"One or more of the test scores are non-finite: [         nan -52.35915636 -51.71490961 -51.05653592 -50.12416514
+ -49.25031418 -48.61007344 -47.69663147 -46.95669998 -46.54303397
+ -46.44548735 -46.68863048 -48.06126764 -51.78675291 -59.00969121
+ -66.76865866 -66.76865866]"
+39,outer_4,Lasso,2,UserWarning,"One or more of the train scores are non-finite: [         nan -37.50487052 -37.54055643 -37.61449044 -37.8728924
+ -38.24359133 -38.64777865 -39.22854453 -40.18672391 -41.51216026
+ -43.05592089 -44.59244868 -47.02569726 -50.92106075 -58.45055956
+ -66.44886706 -66.44886706]"
+40,outer_4,Lasso,2,UserWarning,"One or more of the test scores are non-finite: [        nan  0.2925819   0.31723143  0.3359611   0.35756676  0.37135021
+  0.38701073  0.41249827  0.43401161  0.45236224  0.46612871  0.47251091
+  0.45502926  0.38417883  0.21267026 -0.02197986 -0.02197986]"
+41,outer_4,Lasso,2,UserWarning,"One or more of the train scores are non-finite: [       nan 0.63983586 0.63869444 0.63621907 0.62986777 0.62238617
+ 0.61505815 0.60594139 0.5925751  0.57353405 0.54915948 0.52136886
+ 0.48163892 0.41000475 0.23859916 0.         0.        ]"
+42,outer_4,Lasso,3,FitFailedWarning,"
+11 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.718e+03, tolerance: 1.339e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.371e+03, tolerance: 1.382e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.894e+03, tolerance: 1.383e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.531e+02, tolerance: 1.402e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.655e+03, tolerance: 1.402e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.219e+01, tolerance: 1.339e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.058e+02, tolerance: 1.382e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.837e+03, tolerance: 1.383e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.826e+01, tolerance: 1.402e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.065e+02, tolerance: 1.402e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 5.029e+02, tolerance: 1.402e+01
+"
+43,outer_4,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan           nan -153.51817927 -126.46395661
+ -104.64327383  -83.84200476  -71.11397216  -63.62338326  -59.35900487
+  -58.2037671   -57.10538001  -57.87325443  -61.07858943  -68.82211524
+  -78.40685953  -78.40685953]"
+44,outer_4,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -25.17527604 -29.10071539
+ -32.79398118 -36.57162744 -40.2302341  -43.94185839 -47.27629007
+ -50.30002401 -53.26645124 -56.0732951  -59.95872812 -68.15831534
+ -78.1155374  -78.1155374 ]"
+45,outer_4,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan           nan -109.25239384  -93.59316933
+  -79.2812774   -65.89406714  -57.46646521  -51.27412916  -48.81140136
+  -48.00334989  -47.50031353  -48.67717792  -51.96943548  -59.00969121
+  -66.76865866  -66.76865866]"
+46,outer_4,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -17.57640179 -20.82541272
+ -23.9697188  -27.37771201 -30.80075614 -34.39631305 -37.99581575
+ -41.12709412 -44.03101743 -46.88340416 -50.85665077 -58.45055956
+ -66.44886706 -66.44886706]"
+47,outer_4,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [        nan         nan         nan -2.94457293 -1.68979018 -0.85816905
+ -0.19133163  0.14388265  0.314181    0.40644954  0.42986744  0.45278308
+  0.44032273  0.37901171  0.21267026 -0.02197986 -0.02197986]"
+48,outer_4,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [       nan        nan        nan 0.89578366 0.86079973 0.82338771
+ 0.78052994 0.73459935 0.6833106  0.63349315 0.58514712 0.53480305
+ 0.48450922 0.41068966 0.23859916 0.         0.        ]"
+49,outer_5,Lasso,3,FitFailedWarning,"
+11 fits failed out of a total of 85.
+The score on these train-test partitions for these parameters will be set to nan.
+If these failures are not expected, you can try to debug them by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 9.503e+02, tolerance: 1.335e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.715e+03, tolerance: 1.303e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 8.550e+02, tolerance: 1.301e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.440e+03, tolerance: 1.328e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.496e+03, tolerance: 1.347e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.841e+01, tolerance: 1.335e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 1.783e+01, tolerance: 1.303e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 4.672e+02, tolerance: 1.328e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 6.973e+02, tolerance: 1.347e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 3.888e+02, tolerance: 1.303e+01
+
+--------------------------------------------------------------------------------
+1 fits failed with the following error:
+Traceback (most recent call last):
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\model_selection\_validation.py"", line 859, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\pipeline.py"", line 663, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params[""fit""])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\base.py"", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 1084, in fit
+    _, this_coef, this_dual_gap, this_iter = self.path(
+                                             ~~~~~~~~~^
+        X,
+        ^^
+    ...<20 lines>...
+        sample_weight=sample_weight,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\utils\_param_validation.py"", line 191, in wrapper
+    return func(*args, **kwargs)
+  File ""C:\Users\Anirban\anaconda3\Lib\site-packages\sklearn\linear_model\_coordinate_descent.py"", line 695, in enet_path
+    model = cd_fast.enet_coordinate_descent(
+        coef_, l1_reg, l2_reg, X, y, max_iter, tol, rng, random, positive
+    )
+  File ""sklearn/linear_model/_cd_fast.pyx"", line 271, in sklearn.linear_model._cd_fast.enet_coordinate_descent
+sklearn.exceptions.ConvergenceWarning: Objective did not converge. You might want to increase the number of iterations, check the scale of the features or consider increasing regularisation. Duality gap: 2.936e+01, tolerance: 1.301e+01
+"
+50,outer_5,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [          nan           nan           nan -125.84151972 -106.0942242
+  -94.88747365  -82.54089017  -70.29235062  -62.2002696   -58.13864553
+  -56.46617703  -56.93480772  -57.80197273  -60.59373202  -68.08251239
+  -76.77602177  -76.77602177]"
+51,outer_5,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -23.58870927 -26.86560671
+ -30.36890691 -34.10454747 -37.71062371 -41.52824989 -45.35494075
+ -49.0016814  -52.84010527 -56.3264544  -59.83199166 -67.68462965
+ -76.44210379 -76.44210379]"
+52,outer_5,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [         nan          nan          nan -86.32347185 -76.25592795
+ -68.44274002 -61.50185673 -54.58834235 -50.1363083  -47.73305861
+ -46.87400458 -47.48453902 -48.6211636  -51.57411037 -58.45021626
+ -65.30151372 -65.30151372]"
+53,outer_5,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [         nan          nan          nan -16.55003046 -19.15413885
+ -22.31942711 -25.5384256  -28.87558263 -32.75575192 -36.82754181
+ -40.43136433 -43.96277269 -47.4425891  -51.03025529 -58.00655516
+ -64.97371561 -64.97371561]"
+54,outer_5,Lasso,3,UserWarning,"One or more of the test scores are non-finite: [        nan         nan         nan -1.85757893 -1.01800762 -0.60899573
+ -0.21598081  0.12573618  0.3216934   0.4095876   0.44474903  0.4357495
+  0.4189124   0.36172381  0.19446319 -0.02443121 -0.02443121]"
+55,outer_5,Lasso,3,UserWarning,"One or more of the train scores are non-finite: [       nan        nan        nan 0.90477893 0.87647356 0.84211854
+ 0.80080971 0.75643491 0.70473162 0.64784937 0.58901323 0.52214035
+ 0.45698402 0.38729948 0.2159789  0.         0.        ]"

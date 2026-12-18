@@ -1,0 +1,4 @@
+degree,terms,parameters_with_intercept,training_rows,smallest_CV_training_fold,rank_with_intercept,condition_number
+1,10,11,353,282,11,20.73346204934554
+2,64,65,353,282,65,6565.0028016954575
+3,274,275,353,282,275,4901082.92600786

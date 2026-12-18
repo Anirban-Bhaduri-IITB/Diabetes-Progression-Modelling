@@ -1,0 +1,7 @@
+### Interpretation of coefficient selection
+
+**Original features.** OLS: 10/10 nonzero coefficients; Ridge: 10/10 nonzero coefficients; Lasso: 9/10 nonzero coefficients. Linear Lasso excludes s2. s1 coefficients: OLS -44.45, Ridge -34.67, Lasso -11.25. s3 coefficients: OLS +7.68, Ridge +3.37, Lasso -6.74. Correlated serum predictors can share predictive information, so coefficient magnitudes and signs depend on the fitted model. A zero coefficient is an exclusion from this equation, not evidence of biological irrelevance.
+
+**Polynomial features.** Degree-2 Lasso retains 15/64 terms. Selected nonlinear examples: age × sex, bmi^2, bmi × bp, s6^2. Degree-3 Lasso retains 13/274 terms. Selected nonlinear examples: bmi^3, age^2 × sex, bp^3, bmi × bp. Ridge penalizes squared coefficient magnitudes; Lasso can additionally set terms to zero. Powers allow curvature and interactions allow predictor-dependent slopes. Coefficients refer to standardized expanded terms; a raw-input change affects all its powers and interactions.
+
+**Accuracy and interpretability.** The training-based rule selects Lasso, degree 1, with 9/10 terms. Reducing the original feature set by one term is a modest simplicity gain. Fewer terms alone do not establish better prediction or an easier interpretation. Polynomial degree, validation error and term stability must also be considered.

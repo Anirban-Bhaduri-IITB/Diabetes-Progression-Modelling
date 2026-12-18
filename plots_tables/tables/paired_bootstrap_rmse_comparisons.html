@@ -1,0 +1,47 @@
+<style>
+        table.project-evidence {width:100%; min-width:720px; table-layout:fixed;
+          border-collapse:collapse; font-size:13px; line-height:1.4;}
+        table.project-evidence th, table.project-evidence td {
+          white-space:normal !important; overflow-wrap:anywhere;
+          text-align:left !important; vertical-align:top; padding:9px;
+          border-bottom:1px solid #d7dee5;}
+        table.project-evidence thead th {background:#edf3f8; color:#18364e;}
+        table.project-evidence tbody th {font-weight:600;}
+        </style><div style="overflow-x:auto"><table class="dataframe project-evidence">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>preferred</th>
+      <th>RMSE difference</th>
+      <th>95% lower</th>
+      <th>95% upper</th>
+      <th>interpretation</th>
+    </tr>
+    <tr>
+      <th>comparator</th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>OLS_degree_1</th>
+      <td>Lasso_degree_1</td>
+      <td>0.4406</td>
+      <td>-0.4331</td>
+      <td>1.293</td>
+      <td>Interval includes zero; direction remains uncertain</td>
+    </tr>
+    <tr>
+      <th>Lasso_degree_2</th>
+      <td>Lasso_degree_1</td>
+      <td>-2.72</td>
+      <td>-4.762</td>
+      <td>-0.6276</td>
+      <td>Interval favors comparator; exploratory conditional comparison</td>
+    </tr>
+  </tbody>
+</table></div>

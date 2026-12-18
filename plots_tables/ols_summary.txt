@@ -1,0 +1,23 @@
+Original-feature OLS: explicit NumPy/SciPy calculations
+Classical covariance = sigma2 * X+ @ (X+)^T.
+HC3 covariance = X+ @ diag(e_i^2/(1-h_i)^2) @ (X+)^T.
+Coefficient tests and pointwise intervals use Student t with residual df.
+BH adjusts the ten HC3 predictor p-values; no post-Lasso tests.
+
+observations: 353
+design_rank: 11
+df_model: 10
+df_resid: 342
+R2: 0.527919386336
+adjusted_R2: 0.514115859621
+F_statistic: 38.2452540734
+F_pvalue: 5.40832800398e-50
+residual_variance: 2960.81299737
+omnibus_statistic: 1.4570796734
+omnibus_pvalue: 0.482613169896
+Jarque_Bera_statistic: 1.41159950505
+Jarque_Bera_pvalue: 0.49371356765
+skewness: 0.0642904762143
+kurtosis_Pearson: 2.71814949077
+Durbin_Watson: 1.79407681657
+condition_number: 20.7334620493

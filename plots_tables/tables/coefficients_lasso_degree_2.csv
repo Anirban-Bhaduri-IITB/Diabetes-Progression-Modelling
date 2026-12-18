@@ -1,0 +1,65 @@
+term,coefficient,absolute_coefficient,nonzero
+z_age,0.0,0.0,False
+z_sex,-5.341945908506688,5.341945908506688,True
+z_bmi,24.383862339345274,24.383862339345274,True
+z_bp,13.636963519249106,13.636963519249106,True
+z_s1,-0.0,0.0,False
+z_s2,-0.0,0.0,False
+z_s3,-10.036954689397797,10.036954689397797,True
+z_s4,0.0,0.0,False
+z_s5,19.716750490131126,19.716750490131126,True
+z_s6,0.9270071606214566,0.9270071606214566,True
+z_age^2,0.0,0.0,False
+z_age z_sex,4.089265410450271,4.089265410450271,True
+z_age z_bmi,0.0,0.0,False
+z_age z_bp,0.8938796666262692,0.8938796666262692,True
+z_age z_s1,-0.0,0.0,False
+z_age z_s2,-0.40343568375597544,0.40343568375597544,True
+z_age z_s3,0.0,0.0,False
+z_age z_s4,0.0,0.0,False
+z_age z_s5,0.8639190944938185,0.8639190944938185,True
+z_age z_s6,0.0,0.0,False
+z_sex z_bmi,0.0,0.0,False
+z_sex z_bp,0.0,0.0,False
+z_sex z_s1,-0.0,0.0,False
+z_sex z_s2,-0.04945682025772492,0.04945682025772492,True
+z_sex z_s3,0.0,0.0,False
+z_sex z_s4,-0.0,0.0,False
+z_sex z_s5,0.0,0.0,False
+z_sex z_s6,0.0,0.0,False
+z_bmi^2,3.143613171632876,3.143613171632876,True
+z_bmi z_bp,2.611606467200253,2.611606467200253,True
+z_bmi z_s1,-0.0,0.0,False
+z_bmi z_s2,-0.0,0.0,False
+z_bmi z_s3,-0.0,0.0,False
+z_bmi z_s4,0.0,0.0,False
+z_bmi z_s5,0.0,0.0,False
+z_bmi z_s6,0.05939636485111279,0.05939636485111279,True
+z_bp^2,0.0,0.0,False
+z_bp z_s1,0.0,0.0,False
+z_bp z_s2,-0.0,0.0,False
+z_bp z_s3,0.0,0.0,False
+z_bp z_s4,-0.0,0.0,False
+z_bp z_s5,0.0,0.0,False
+z_bp z_s6,-0.0,0.0,False
+z_s1^2,-0.0,0.0,False
+z_s1 z_s2,-0.0,0.0,False
+z_s1 z_s3,0.0,0.0,False
+z_s1 z_s4,-0.0,0.0,False
+z_s1 z_s5,-0.0,0.0,False
+z_s1 z_s6,0.0,0.0,False
+z_s2^2,-0.0,0.0,False
+z_s2 z_s3,-0.0,0.0,False
+z_s2 z_s4,-0.0,0.0,False
+z_s2 z_s5,-0.0,0.0,False
+z_s2 z_s6,0.0,0.0,False
+z_s3^2,0.0,0.0,False
+z_s3 z_s4,-0.0,0.0,False
+z_s3 z_s5,0.0,0.0,False
+z_s3 z_s6,-0.0,0.0,False
+z_s4^2,0.0,0.0,False
+z_s4 z_s5,-0.0,0.0,False
+z_s4 z_s6,0.0,0.0,False
+z_s5^2,-0.0,0.0,False
+z_s5 z_s6,0.0,0.0,False
+z_s6^2,1.8599676677993187,1.8599676677993187,True

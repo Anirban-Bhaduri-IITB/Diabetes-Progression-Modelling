@@ -1,0 +1,11 @@
+{
+  "rule": "Within 2% of minimum CV RMSE; lower degree, fewer nonzero terms, lower RMSE",
+  "cv_best_candidate": "Lasso_degree_1",
+  "preferred_candidate": "Lasso_degree_1",
+  "rmse_tolerance_limit": 56.45627301817388,
+  "family_best": {
+    "OLS": "OLS_degree_1",
+    "Ridge": "Ridge_degree_1",
+    "Lasso": "Lasso_degree_1"
+  }
+}

@@ -1,0 +1,11 @@
+feature,description
+age,Age
+sex,Sex (two supplied codes)
+bmi,Body mass index
+bp,Average blood pressure
+s1,Total serum cholesterol
+s2,LDL
+s3,HDL
+s4,Total cholesterol / HDL ratio
+s5,Log-transformed triglycerides
+s6,Blood sugar

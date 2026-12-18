@@ -1,0 +1,119 @@
+{
+  "run_id": "20261022T070250788471Z",
+  "created_utc": "2026-10-22T07:16:56.369586+00:00",
+  "source": {
+    "source_release": "scikit-learn 1.8.0",
+    "urls": [
+      "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.8.0/sklearn/datasets/data/diabetes_data_raw.csv.gz",
+      "https://raw.githubusercontent.com/scikit-learn/scikit-learn/1.8.0/sklearn/datasets/data/diabetes_target.csv.gz"
+    ],
+    "raw_sha256": {
+      "diabetes_data_raw.csv.gz": "7fc0ded571454b1982210d3bb43f0aca44eae01a0b8654a3b24022bdb6b38009",
+      "diabetes_target.csv.gz": "8e53f65eb811df43c206f3534bb3af0e5fed213bc37ed6ba36310157d6023803"
+    },
+    "csv_sha256": "fb029a12327a229d0ae82028b24de8c46b99d3c54b836a34a947253ba388450e"
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 353,
+  "test_rows": 89,
+  "folds": 5,
+  "degrees": [
+    1,
+    2,
+    3
+  ],
+  "ridge_alphas": [
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.03162277660168379,
+    0.1,
+    0.31622776601683794,
+    1.0,
+    3.1622776601683795,
+    10.0,
+    31.622776601683793,
+    100.0,
+    316.22776601683796,
+    1000.0,
+    3162.2776601683795,
+    10000.0,
+    31622.776601683792,
+    100000.0
+  ],
+  "lasso_alphas": [
+    0.01,
+    0.01778279410038923,
+    0.03162277660168379,
+    0.05623413251903491,
+    0.1,
+    0.1778279410038923,
+    0.31622776601683794,
+    0.5623413251903491,
+    1.0,
+    1.7782794100389228,
+    3.1622776601683795,
+    5.623413251903491,
+    10.0,
+    17.78279410038923,
+    31.622776601683793,
+    56.23413251903491,
+    100.0
+  ],
+  "nested_cv": {
+    "outer_folds": 5,
+    "inner_folds": 5,
+    "assessment_target": "full family/degree/alpha selection procedure",
+    "outer_seed": 42,
+    "inner_seed_rule": "RANDOM_STATE + outer_fold",
+    "pooled_procedure_metrics": {
+      "RMSE": 55.68322005003151,
+      "MAE": 45.38760098051556,
+      "R2": 0.48972713957931424
+    }
+  },
+  "bootstrap": {
+    "repeats": 5000,
+    "seed": 1042,
+    "comparators": [
+      "OLS_degree_1",
+      "Lasso_degree_2"
+    ],
+    "exploratory": true,
+    "difference": "comparator RMSE minus preferred RMSE"
+  },
+  "holdout_previously_examined": true,
+  "convergence": {
+    "nonfinite_fold_evaluations": 61,
+    "automatic_retry": false
+  },
+  "selection": {
+    "rule": "Within 2% of minimum CV RMSE; lower degree, fewer nonzero terms, lower RMSE",
+    "cv_best_candidate": "Lasso_degree_1",
+    "preferred_candidate": "Lasso_degree_1",
+    "rmse_tolerance_limit": 56.45627301817388,
+    "family_best": {
+      "OLS": "OLS_degree_1",
+      "Ridge": "Ridge_degree_1",
+      "Lasso": "Lasso_degree_1"
+    }
+  },
+  "search_warning_count": 56,
+  "execution_engine": "ZMQInteractiveShell",
+  "statistical_implementation": "explicit NumPy/SciPy OLS, HC3, BH, VIF and influence formulas",
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.10.6",
+    "threadpoolctl": "3.5.0"
+  },
+  "figures_png": 16,
+  "tables_csv": 142,
+  "tables_html": 3,
+  "project_brief": "Predicting Diabetes Disease Progression, Sections 1\u20136",
+  "closeup_inclusion": "Development CV RMSE <= training-CV mean baseline"
+}
